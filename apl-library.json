@@ -1,20 +1,20 @@
 {
-  "name": "logomaker",
-  "package": "logomaker",
-  "version": "1.0.0",
-  "title": "مكتبة logomaker — مكتبة logomaker للغة APL للغة APL",
-  "description": "مكتبة logomaker للغة APL. كلمات عربية للغة APL تلف حزمة logomaker.",
-  "entry": "logomaker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "logomaker"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "logomaker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-logomaker"
+ "name": "logomaker",
+ "package": "logomaker",
+ "version": "1.0.0",
+ "title": "مكتبة logomaker للغة APL",
+ "description": "مكتبة logomaker للغة APL. كلمات عربية للغة APL تلف حزمة logomaker.",
+ "entry": "logomaker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "logomaker"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "logomaker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-logomaker"
 }
