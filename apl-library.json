@@ -3,7 +3,7 @@
  "package": "logomaker",
  "version": "1.0.0",
  "title": "مكتبة logomaker للغة APL",
- "description": "مكتبة logomaker للغة APL. كلمات عربية للغة APL تلف حزمة logomaker.",
+ "description": "رسم شعارات التسلسلات الجينية بأسماء عربية: الحروف والرموز وأمثلتها.",
  "entry": "logomaker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
